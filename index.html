@@ -64,6 +64,10 @@ a{color:var(--accent)}
 .checker{height:14px;border-radius:999px;background-image:repeating-conic-gradient(var(--accent) 0% 25%,var(--surface) 0% 50%);background-size:14px 14px}
 .checker.flat{border-radius:0}
 
+/* URL change notice */
+.url-notice{margin-top:16px;background:var(--surface);border:2px solid var(--accent);border-radius:16px;padding:14px 16px;font-size:14px;font-weight:700;line-height:1.7;color:var(--text)}
+.url-notice a{color:var(--accent);font-weight:900;text-decoration:underline;text-underline-offset:2px;word-break:break-all}
+
 /* tabs */
 .tabbar{display:flex;gap:4px;padding-top:16px}
 .tab{flex:1;border:none;white-space:nowrap;padding:10px 2px;font-size:12px;font-weight:700;color:var(--dim);
@@ -385,6 +389,7 @@ html[data-hatch-size="medium"] .w-sec ul{gap:4px}
 <body>
 <section id="widget" aria-label="今日のLiSA"></section>
 <div class="wrap">
+  <div class="url-notice" role="note">URLが変わりました。新URL：<a href="https://ry0mhey.github.io/lisa-dashboard/">https://ry0mhey.github.io/lisa-dashboard/</a>（ブックマークの変更をお願いします）</div>
   <nav class="tabbar" aria-label="表示切り替え" id="tabbar"></nav>
   <div class="tabline" aria-hidden="true"></div>
   <header>
